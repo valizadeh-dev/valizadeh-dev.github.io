@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valizadeh Dev | توسعه‌دهنده وب</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+<body>
+    <header>
+        <h1 id="name">علیرضا ولی‌زاده</h1>
+        <p id="job">توسعه‌دهنده فرانت‌اند</p>
+        <nav>
+            <ul>
+                <li><a id="navAbout" href="#about">👤 درباره من</a></li>
+                <li><a id="navSkills" href="#skills">💻 مهارت‌ها</a></li>
+                <li><a id="navProjects" href="#projects">📁 نمونه‌کارها</a></li>
+                <li><a id="navContact" href="#contact">✉️ تماس</a></li>
+                <li><a id="navResume" href="resume.html">📄 رزومه</a></li>
+            </ul>
+        </nav>
+        <div>
+            <button id="themeButton" title="تغییر تم">🌙</button>
+            <button id="langButton" title="تغییر زبان">🌐</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2 id="aboutTitle">درباره من</h2>
+            <div class="about-content">
+                <img src="Profile.jpeg" alt="علیرضا ولی‌زاده" class="profile-pic">
+                <p id="aboutText">من علیرضا ولی‌زاده هستم و در حال یادگیری توسعه وب هستم. با HTML، CSS و JavaScript صفحات وب می‌سازم و هر روز مهارت‌هام رو بیشتر می‌کنم. به ساختن سایت‌های ساده، تمیز و کاربردی علاقه دارم.</p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 id="skillsTitle">مهارت‌ها</h2>
+            <ul id="skillsList">
+                <li><i class="devicon-html5-plain colored"></i> HTML</li>
+                <li><i class="devicon-css3-plain colored"></i> CSS</li>
+                <li><i class="devicon-javascript-plain colored"></i> JavaScript</li>
+                <li>📱 طراحی واکنش‌گرا</li>
+                <li>🧩 Flexbox</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2 id="projectsTitle">نمونه‌کارها</h2>
+
+            <div class="project-card">
+                <h3 id="project1Title">سایت شخصی دو زبانه</h3>
+                <p id="project1Desc">سایت شخصی با قابلیت تغییر زبان (فارسی/انگلیسی)، حالت تاریک/روشن و طراحی واکنش‌گرا. ساخته شده با HTML، CSS و JavaScript.</p>
+                <a id="project1Link" href="#">مشاهده</a>
+            </div>
+
+            <div class="project-card">
+                <h3 id="project2Title">پروژه بعدی (به زودی)</h3>
+                <p id="project2Desc">به زودی پروژه‌های بیشتری اینجا اضافه می‌شه.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 id="contactTitle">تماس با من</h2>
+            <form id="contactForm">
+                <input type="text" id="formName" placeholder="نام شما" required>
+                <input type="email" id="formEmail" placeholder="ایمیل شما" required>
+                <textarea id="formMessage" placeholder="پیام شما" required></textarea>
+                <button type="submit">ارسال</button>
+            </form>
+            <p id="formStatus"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p id="footerText">© 2025 Valizadeh Dev</p>
+        <p id="clock"></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

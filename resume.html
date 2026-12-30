@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رزومه | Valizadeh Dev</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .resume-box {
+            background-color: white;
+            max-width: 700px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .resume-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .resume-pic {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #1a73e8;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        }
+
+        .resume-box h1 {
+            margin: 0 0 5px 0;
+        }
+
+        .resume-box .subtitle {
+            color: #666;
+            font-size: 18px;
+            margin: 0;
+        }
+
+        .resume-box h2 {
+            color: #1a73e8;
+            border-bottom: 2px solid #e8f0fe;
+            padding-bottom: 8px;
+            margin-top: 25px;
+        }
+
+        .resume-box h3 {
+            color: #333;
+            margin-bottom: 5px;
+            margin-top: 15px;
+        }
+
+        .resume-box ul {
+            padding-right: 20px;
+            line-height: 1.8;
+        }
+
+        .resume-box p {
+            line-height: 1.8;
+        }
+
+        .resume-actions {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .resume-actions button {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid #d0d7de;
+            background-color: white;
+            font-size: 20px;
+            cursor: pointer;
+            margin: 0 5px;
+        }
+
+        .dark-mode .resume-box {
+            background-color: #2d2d2d;
+            color: #f0f0f0;
+        }
+
+        .dark-mode .resume-box .subtitle {
+            color: #aaa;
+        }
+
+        .dark-mode .resume-box h3 {
+            color: #f0f0f0;
+        }
+
+        .dark-mode .resume-pic {
+            border-color: #66b0ff;
+        }
+
+        .dark-mode .resume-actions button {
+            background-color: #2d2d2d;
+            border-color: #444;
+            color: #f0f0f0;
+        }
+
+        html[lang="en"] .resume-box {
+            text-align: left;
+        }
+
+        html[lang="en"] .resume-box ul {
+            padding-right: 0;
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-box">
+        <div class="resume-header">
+            <img src="Profile.jpeg" alt="علیرضا ولی‌زاده" class="resume-pic">
+            <div>
+                <h1 id="resumeName">علیرضا ولی‌زاده</h1>
+                <p class="subtitle" id="resumeJob">توسعه‌دهنده فرانت‌اند</p>
+            </div>
+        </div>
+
+        <h2 id="contactTitle">اطلاعات تماس</h2>
+        <p id="contactInfo">
+            ایمیل: valizadeh.developer@gmail.com<br>
+            تلفن: ۰۹۱۹۰۰۵۵۲۲۸<br>
+            محل زندگی: فردیس، البرز
+        </p>
+
+        <h2 id="summaryTitle">خلاصه شغلی</h2>
+        <p id="summaryText">
+            توسعه‌دهنده فرانت‌اند با علاقه به ساخت صفحات وب ساده، تمیز و واکنش‌گرا. در حال یادگیری HTML، CSS و JavaScript و هر روز در حال افزایش مهارت‌ها. هدفم تبدیل ایده‌ها به وب‌سایت‌هایی است که واقعاً کار کنند و تجربه کاربری خوبی داشته باشند.
+        </p>
+
+        <h2 id="skillsTitle">مهارت‌ها</h2>
+        <ul id="skillsList">
+            <li><strong>HTML5</strong> — ساخت ساختار معنایی صفحات وب</li>
+            <li><strong>CSS3</strong> — استایل‌دهی، طراحی واکنش‌گرا، Flexbox</li>
+            <li><strong>JavaScript</strong> — تعاملات ساده، DOM، رویدادها</li>
+        </ul>
+
+        <h2 id="projectsTitle">پروژه‌ها</h2>
+        <h3 id="project1Title">سایت شخصی دو زبانه</h3>
+        <p id="project1Desc">
+            سایت شخصی با قابلیت تغییر زبان (فارسی/انگلیسی)، حالت تاریک/روشن، طراحی واکنش‌گرا، فرم تماس و ساعت زنده. ساخته شده با HTML، CSS و JavaScript.
+        </p>
+
+        <h2 id="goalsTitle">هدف‌ها</h2>
+        <p id="goalsText">
+            هدف من تبدیل شدن به یک توسعه‌دهنده فرانت‌اند حرفه‌ای است که بتواند پروژه‌های واقعی را با کیفیت بالا تحویل دهد. در حال یادگیری React و Next.js هستم و به دنبال فرصت‌هایی برای کار روی پروژه‌های واقعی هستم.
+        </p>
+
+        <h2 id="educationTitle">تحصیلات</h2>
+        <p id="educationText">دیپلم</p>
+
+        <h2 id="languagesTitle">زبان‌ها</h2>
+        <ul id="languagesList">
+            <li>فارسی (مادری)</li>
+            <li>انگلیسی (در حال یادگیری)</li>
+        </ul>
+    </div>
+
+    <div class="resume-actions">
+        <button id="themeButton" title="تغییر تم">🌙</button>
+        <button id="langButton" title="تغییر زبان">🌐</button>
+    </div>
+
+    <p style="text-align:center; margin-top:20px;">
+        <a href="index.html" id="backLink">بازگشت به صفحه اصلی</a>
+    </p>
+
+    <script>
+        // ================== تم ==================
+        let savedTheme = localStorage.getItem("theme");
+        if (savedTheme === "dark") {
+            document.body.classList.add("dark-mode");
+            document.getElementById("themeButton").textContent = "☀️";
+        }
+        document.getElementById("themeButton").addEventListener("click", function() {
+            document.body.classList.toggle("dark-mode");
+            if (document.body.classList.contains("dark-mode")) {
+                this.textContent = "☀️";
+                localStorage.setItem("theme", "dark");
+            } else {
+                this.textContent = "🌙";
+                localStorage.setItem("theme", "light");
+            }
+        });
+
+        // ================== زبان ==================
+        let isEnglish = localStorage.getItem("lang") === "en";
+
+        function applyResumeLanguage(english) {
+            if (english) {
+                document.documentElement.lang = "en";
+                document.documentElement.dir = "ltr";
+                document.getElementById("resumeName").textContent = "Alireza Valizadeh";
+                document.getElementById("resumeJob").textContent = "Front-End Developer";
+                document.getElementById("contactTitle").textContent = "Contact Information";
+                document.getElementById("contactInfo").innerHTML = "Email: valizadeh.developer@gmail.com<br>Phone: +98 919 005 5228<br>Location: Fardis, Alborz, Iran";
+                document.getElementById("summaryTitle").textContent = "Professional Summary";
+                document.getElementById("summaryText").textContent = "Front-End Developer passionate about building simple, clean, and responsive web pages. Currently learning HTML, CSS, and JavaScript, improving skills every day. My goal is to turn ideas into websites that truly work and provide a great user experience.";
+                document.getElementById("skillsTitle").textContent = "Skills";
+                document.getElementById("skillsList").innerHTML = "<li><strong>HTML5</strong> — Semantic page structure</li><li><strong>CSS3</strong> — Styling, Responsive Design, Flexbox</li><li><strong>JavaScript</strong> — Simple interactions, DOM, Events</li>";
+                document.getElementById("projectsTitle").textContent = "Projects";
+                document.getElementById("project1Title").textContent = "Bilingual Personal Website";
+                document.getElementById("project1Desc").textContent = "Personal website with language switching (Persian/English), dark/light mode, responsive design, contact form, and live clock. Built with HTML, CSS, and JavaScript.";
+                document.getElementById("goalsTitle").textContent = "Goals";
+                document.getElementById("goalsText").textContent = "My goal is to become a professional Front-End Developer who can deliver real projects with high quality. I am currently learning React and Next.js and looking for opportunities to work on real projects.";
+                document.getElementById("educationTitle").textContent = "Education";
+                document.getElementById("educationText").textContent = "High School Diploma";
+                document.getElementById("languagesTitle").textContent = "Languages";
+                document.getElementById("languagesList").innerHTML = "<li>Persian (Native)</li><li>English (Learning)</li>";
+                document.getElementById("backLink").textContent = "Back to Home";
+            } else {
+                document.documentElement.lang = "fa";
+                document.documentElement.dir = "rtl";
+                document.getElementById("resumeName").textContent = "علیرضا ولی‌زاده";
+                document.getElementById("resumeJob").textContent = "توسعه‌دهنده فرانت‌اند";
+                document.getElementById("contactTitle").textContent = "اطلاعات تماس";
+                document.getElementById("contactInfo").innerHTML = "ایمیل: valizadeh.developer@gmail.com<br>تلفن: ۰۹۱۹۰۰۵۵۲۲۸<br>محل زندگی: فردیس، البرز";
+                document.getElementById("summaryTitle").textContent = "خلاصه شغلی";
+                document.getElementById("summaryText").textContent = "توسعه‌دهنده فرانت‌اند با علاقه به ساخت صفحات وب ساده، تمیز و واکنش‌گرا. در حال یادگیری HTML، CSS و JavaScript و هر روز در حال افزایش مهارت‌ها. هدفم تبدیل ایده‌ها به وب‌سایت‌هایی است که واقعاً کار کنند و تجربه کاربری خوبی داشته باشند.";
+                document.getElementById("skillsTitle").textContent = "مهارت‌ها";
+                document.getElementById("skillsList").innerHTML = "<li><strong>HTML5</strong> — ساخت ساختار معنایی صفحات وب</li><li><strong>CSS3</strong> — استایل‌دهی، طراحی واکنش‌گرا، Flexbox</li><li><strong>JavaScript</strong> — تعاملات ساده، DOM، رویدادها</li>";
+                document.getElementById("projectsTitle").textContent = "پروژه‌ها";
+                document.getElementById("project1Title").textContent = "سایت شخصی دو زبانه";
+                document.getElementById("project1Desc").textContent = "سایت شخصی با قابلیت تغییر زبان (فارسی/انگلیسی)، حالت تاریک/روشن، طراحی واکنش‌گرا، فرم تماس و ساعت زنده. ساخته شده با HTML، CSS و JavaScript.";
+                document.getElementById("goalsTitle").textContent = "هدف‌ها";
+                document.getElementById("goalsText").textContent = "هدف من تبدیل شدن به یک توسعه‌دهنده فرانت‌اند حرفه‌ای است که بتواند پروژه‌های واقعی را با کیفیت بالا تحویل دهد. در حال یادگیری React و Next.js هستم و به دنبال فرصت‌هایی برای کار روی پروژه‌های واقعی هستم.";
+                document.getElementById("educationTitle").textContent = "تحصیلات";
+                document.getElementById("educationText").textContent = "دیپلم";
+                document.getElementById("languagesTitle").textContent = "زبان‌ها";
+                document.getElementById("languagesList").innerHTML = "<li>فارسی (مادری)</li><li>انگلیسی (در حال یادگیری)</li>";
+                document.getElementById("backLink").textContent = "بازگشت به صفحه اصلی";
+            }
+        }
+
+        applyResumeLanguage(isEnglish);
+
+        document.getElementById("langButton").addEventListener("click", function() {
+            isEnglish = !isEnglish;
+            applyResumeLanguage(isEnglish);
+            localStorage.setItem("lang", isEnglish ? "en" : "fa");
+        });
+    </script>
+</body>
+</html>
