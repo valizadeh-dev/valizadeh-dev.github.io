@@ -114,3 +114,4 @@ function updateClock() {
 }
 updateClock();
 setInterval(updateClock, 1000);
+document.getElementById("year").textContent = new Date().getFullYear();
